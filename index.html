@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дом быта и мастерская — Люберцы, проспект Победы, 6</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;color:#1e2226;background:#f7f6f3;line-height:1.55;-webkit-font-smoothing:antialiased}
+.c{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:rgba(247,246,243,.94);backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid #e2dfd7;position:sticky;top:0;z-index:10}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:Georgia,serif;font-size:21px;font-weight:700;color:#1d2228}.logo span{color:#b57424;font-style:italic;font-weight:400}
+.nav-r{display:flex;align-items:center;gap:12px}
+.tel{color:#1d2228;text-decoration:none;font-weight:600;font-size:14px}
+.btn-sm{background:#1d2228;color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600}
+.hero{padding:65px 0 75px;border-bottom:1px solid #e2dfd7;background:linear-gradient(180deg,#efece4 0%,#f7f6f3 100%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:35px;align-items:center}
+.tag{display:inline-block;background:#eadfc8;color:#7a4b12;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-family:Georgia,serif;font-size:37px;line-height:1.18;margin-bottom:16px;font-weight:400;color:#1d2228}
+.hero p{color:#575c63;font-size:16px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#1d2228;color:#f7f6f3;padding:15px 30px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+.hero-card{background:#1d2228;color:#f7f6f3;padding:30px;border-radius:14px}
+.hero-card h3{font-family:Georgia,serif;font-size:21px;font-weight:400;margin-bottom:16px;color:#e8b46d}
+.hc-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #303740;font-size:14px}
+.hc-row span{color:#a4abb3}
+section{padding:70px 0}
+h2{font-family:Georgia,serif;font-size:30px;margin-bottom:10px;font-weight:400;color:#1d2228}
+.sub{color:#5e646b;margin-bottom:38px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{background:#fff;padding:28px;border-radius:12px;border:1px solid #e2dfd7}
+.step{font-size:12px;font-weight:700;color:#b57424;letter-spacing:1px;margin-bottom:8px;display:block}
+.card h3{font-size:18px;margin-bottom:8px;color:#1d2228}
+.card p{font-size:14px;color:#575c63}
+.alt{background:#efece4;border-top:1px solid #e2dfd7;border-bottom:1px solid #e2dfd7}
+.srv{background:#fff;padding:20px 24px;border-radius:10px;border:1px solid #e2dfd7;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.srv h4{font-size:16px;margin-bottom:3px}.srv span{font-size:13px;color:#5e646b}
+.price{font-weight:600;color:#1d2228;background:#f7f4ec;border:1px solid #e2dfd7;padding:6px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.promo{background:#b57424;color:#fff;border-radius:14px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.promo h3{font-family:Georgia,serif;font-size:25px;font-weight:400;margin-bottom:6px}
+.promo p{color:#fcf2e3;font-size:15px}
+.btn-w{background:#fff;color:#1d2228;padding:14px 28px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+details{background:#fff;border:1px solid #e2dfd7;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:'+';font-size:20px;color:#b57424}
+details[open] summary::after{content:'−'}
+details p{margin-top:12px;font-size:14px;color:#575c63;border-top:1px solid #efece4;padding-top:12px}
+.stars{color:#b57424;margin-bottom:10px;letter-spacing:2px}
+.foot-box{background:#1d2228;color:#f7f6f3;border-radius:16px;padding:48px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.foot-box h2{color:#fff;margin-bottom:12px}
+.foot-box p{color:#a4abb3;margin-bottom:8px;font-size:15px}
+footer{text-align:center;padding:26px;font-size:13px;color:#6e747a}
+@media(max-width:768px){.hero-grid,.foot-box{grid-template-columns:1fr}.hero h1{font-size:30px}.tel{display:none}}
+</style>
+</head>
+<body>
+<header><div class="c hi"><div class="logo">Мастерская <span>на Победы</span></div><div class="nav-r"><a href="tel:+79661123663" class="tel">+7 (966) 112-36-63</a><a href="tel:+79661123663" class="btn-sm">Позвонить</a></div></div></header>
+<div class="hero"><div class="c hero-grid"><div><div class="tag">Люберцы • проспект Победы, 6</div><h1>Ремонт обуви, изготовление ключей и фотоуслуги</h1><p>Профессиональный ремонт обуви любой сложности, дубликаты квартирных и домофонных ключей, замена батареек, ксерокопия и печать документов.</p><a href="tel:+79661123663" class="btn">Узнать стоимость по телефону →</a></div><div class="hero-card"><h3>Информация о мастерской</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 4.4 на Яндекс Картах</b></div><div class="hc-row"><span>Адрес</span><b>Люберцы, пр-т Победы, 6</b></div><div class="hc-row"><span>График работы</span><b>Ежедневно 09:00–20:30</b></div><div class="hc-row" style="border:none"><span>Срочные работы</span><b>При вас за 10–15 минут</b></div></div></div></div>
+<section><div class="c"><h2>Услуги и ориентировочные цены</h2><p class="sub">Качественные материалы, точные станки и быстрое выполнение заказов</p><div class="grid2"><div class="srv"><div><h4>Изготовление дубликатов ключей</h4><span>Квартирные, ригельные, домофонные и почтовые ключи</span></div><div class="price">от 350 ₽</div></div><div class="srv"><div><h4>Ремонт и реставрация обуви</h4><span>Замена набоек, профилактика, прошивка, растяжка</span></div><div class="price">от 400 ₽</div></div><div class="srv"><div><h4>Замена батареек и ремешков</h4><span>В наручных часах, брелоках автосигнализации и ключах</span></div><div class="price">от 300 ₽</div></div><div class="srv"><div><h4>Ремонт сумок, рюкзаков и чемоданов</h4><span>Замена молний, бегунков, ручек и фурнитуры</span></div><div class="price">от 450 ₽</div></div><div class="srv"><div><h4>Копирование, печать и сканирование</h4><span>Черно-белая и цветная печать документов А4</span></div><div class="price">от 30 ₽</div></div><div class="srv"><div><h4>Заточка бытового инструмента</h4><span>Заточка ножей, ножниц и мелкого инструмента</span></div><div class="price">от 250 ₽</div></div></div></div></section>
+<section style="padding-top:0"><div class="c"><div class="promo"><div><h3>Бесплатная консультация мастера</h3><p>Позвоните нам перед визитом — подскажем наличие заготовок, стоимость и время работы</p></div><a href="tel:+79661123663" class="btn-w">Позвонить мастеру</a></div></div></section>
+<section class="alt"><div class="c"><h2>Как мы работаем</h2><p class="sub">Бережное отношение к вещам и прозрачная цена до начала ремонта</p><div class="grid3"><div class="card"><span class="step">ШАГ 01</span><h3>Осмотр и расчет</h3><p>Мастер оценивает объем работы, подбирает материалы и называет точную цену сразу.</p></div><div class="card"><span class="step">ШАГ 02</span><h3>Выполнение при вас</h3><p>Дубликаты ключей, замену батареек и копирование документов выполняем за 5–15 минут.</p></div><div class="card"><span class="step">ШАГ 03</span><h3>Проверка и выдача</h3><p>Вы проверяете готовый результат на месте и оплачиваете только выполненную работу.</p></div></div></div></section>
+<section><div class="c"><h2>Частые вопросы посетителей</h2><p class="sub">Нажмите на вопрос, чтобы раскрыть ответ</p><details><summary>Делаете ли вы домофонные таблетки и бесконтактные брелоки?</summary><p>Да, мы изготавливаем дубликаты контактных и бесконтактных домофонных ключей, а также квартирных и гаражных ключей.</p></details><details><summary>Сколько времени занимает замена набоек или мелкий ремонт обуви?</summary><p>Мелкий ремонт (набойки, подклейка, замена бегунка) при наличии свободного времени выполняется в день обращения или к следующему дню.</p></details><details><summary>Можно ли распечатать документы с телефона?</summary><p>Да, вы можете прислать файлы на месте в мастерской и сразу распечатать или отсканировать нужные документы.</p></details></div></section>
+<section style="padding-top:0"><div class="c"><h2>Отзывы жителей Люберец</h2><p class="sub">Оценки посетителей мастерской на Яндекс Картах</p><div class="grid3"><div class="card"><div class="stars">★★★★★</div><p>«Очень выручили! Сделали сложный ключ за пару минут, всё подошло идеально с первого раза. Мастер вежливый и опытный.»</p><br><b>Алексей Р. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Отдавала сюда осенние сапоги на профилактику и замену набоек. Сделали очень аккуратно, как новые. Цены адекватные.»</p><br><b>Елена М. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Удобно, что в одном месте можно и батарейку в часах поменять, и документы отксерокопировать. Работают каждый день до вечера.»</p><br><b>Игорь К. • Яндекс Карты</b></div></div></div></section>
